@@ -1,0 +1,191 @@
+/**
+ * Smooth Navigation Adjustments
+ * Use these styles to help your pages adapt to the new smooth navigation system
+ */
+
+/* Account for fixed navbar height */
+main {
+    padding-top: 20px;
+    padding-bottom: 40px;
+}
+
+/* Container adjustments to work with navbar */
+.container,
+.container-fluid {
+    animation: slideIn 0.4s ease-out;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* Alert/Message animations */
+.alert {
+    animation: slideDown 0.3s ease-out;
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Card hover effects for smooth transitions */
+.card {
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+}
+
+/* Button smooth interactions */
+button,
+.btn {
+    transition: all 0.2s ease;
+}
+
+button:hover,
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+button:active,
+.btn:active {
+    transform: translateY(0px);
+}
+
+/* Form input smooth focus */
+input:focus,
+textarea:focus,
+select:focus {
+    transition: all 0.2s ease;
+    border-color: var(--primary-color, #0055cc);
+    box-shadow: 0 0 0 3px rgba(0, 85, 204, 0.1);
+}
+
+/* Link smooth transitions */
+a {
+    transition: all 0.2s ease;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Table row hover for better readability */
+table tbody tr {
+    transition: all 0.2s ease;
+}
+
+table tbody tr:hover {
+    background-color: rgba(0, 85, 204, 0.05);
+}
+
+/* Badge and status animations */
+.badge {
+    animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* Modal smooth animations */
+.modal {
+    animation: modalFadeIn 0.3s ease-out;
+}
+
+@keyframes modalFadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Dropdown smooth animations */
+.dropdown-menu {
+    animation: dropdownSlide 0.2s ease-out;
+}
+
+@keyframes dropdownSlide {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Loading skeleton animations */
+.skeleton {
+    animation: shimmer 1.5s infinite;
+    background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+    background-size: 200% 100%;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    main {
+        padding-top: 15px;
+        padding-bottom: 30px;
+    }
+
+    .container,
+    .container-fluid {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .card {
+        margin-bottom: 15px;
+    }
+}
+
+/* Print adjustments */
+@media print {
+    nav.navbar,
+    .breadcrumb-container,
+    .loading-spinner,
+    .back-to-top {
+        display: none !important;
+    }
+
+    main {
+        padding-top: 0;
+        margin-top: 0;
+    }
+}

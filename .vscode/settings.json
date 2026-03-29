@@ -1,0 +1,4 @@
+{
+    "chat.agent.maxRequests": 100,
+    "workbench.browser.enableChatTools": true
+}
