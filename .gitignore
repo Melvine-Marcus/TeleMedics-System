@@ -1,0 +1,9 @@
+config.php
+*.env
+database.sql
+uploads/
+*.log
+.vscode/
+*.pem
+*.key
+*.crt
